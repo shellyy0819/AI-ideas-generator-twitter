@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Text Extractor",
+  "description": "Extracts main text content from the current page and displays it in the popup.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Extract Text",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+} 
